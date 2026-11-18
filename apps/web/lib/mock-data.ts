@@ -411,17 +411,17 @@ export const MOCK_CURSOS: Curso[] = [
     status: 'published',
   },
   {
-    id: 'nutri-ceo-1',
-    title: 'Nutri CEO',
-    slug: 'nutri-ceo',
+    id: 'trilha-empreendedora-1',
+    title: 'Trilha Empreendedora',
+    slug: 'trilha-empreendedora',
     description: 'Desenvolvimento de gestão e empreendedorismo para nutricionistas que querem construir um negócio sólido. Vendas, marca, finanças, IA e jornada do paciente — em parceria com a faculdade VP.',
     headline: 'Construa sua carreira de forma mais assertiva e com direcionamento.',
-    featuredImage: '/images/cursos/nutri-ceo.webp',
+    featuredImage: '/images/cursos/trilha-empreendedora.webp',
     content: [
       {
         children: [
           {
-            text: 'O Nutri CEO é uma iniciativa da Nutrindo Juntos em parceria com a faculdade VP, criada para nutricionistas que estão começando a empreender e querem construir seu negócio com mais estratégia, segurança e profissionalismo.'
+            text: 'A Trilha Empreendedora é uma iniciativa da Nutrindo Juntos em parceria com a faculdade VP, criada para nutricionistas que estão começando a empreender e querem construir seu negócio com mais estratégia, segurança e profissionalismo.'
           }
         ]
       }

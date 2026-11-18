@@ -15,7 +15,7 @@ const INCLUDES = [
   'Aulas com especialistas convidados',
 ]
 
-interface NutriCEOOfferProps {
+interface TrilhaEmpreendedoraOfferProps {
   course: {
     slug: string
     title: string
@@ -29,7 +29,7 @@ interface NutriCEOOfferProps {
   }
 }
 
-export function NutriCEOOffer({ course }: NutriCEOOfferProps) {
+export function TrilhaEmpreendedoraOffer({ course }: TrilhaEmpreendedoraOfferProps) {
   const formatPrice = (price: number) =>
     new Intl.NumberFormat('pt-BR', {
       style: 'currency',
@@ -95,11 +95,11 @@ export function NutriCEOOffer({ course }: NutriCEOOfferProps) {
             rel="noopener noreferrer"
             onClick={handleCheckoutClick}
           >
-            Quero ser Nutri CEO
+            Quero entrar na Trilha
             <ExternalLink className="ml-2 h-4 w-4" />
           </a>
         ) : (
-          <span>Quero ser Nutri CEO</span>
+          <span>Quero entrar na Trilha</span>
         )}
       </Button>
 

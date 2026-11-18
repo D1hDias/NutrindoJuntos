@@ -8,8 +8,8 @@ import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
 import { PaymentOptions, CourseModalities } from '@/components/courses/PaymentButton'
 import { RHPartnership } from '@/components/courses/RHPartnership'
-import { NutriCEOContent } from '@/components/courses/NutriCEOContent'
-import { NutriCEOOffer } from '@/components/courses/NutriCEOOffer'
+import { TrilhaEmpreendedoraContent } from '@/components/courses/TrilhaEmpreendedoraContent'
+import { TrilhaEmpreendedoraOffer } from '@/components/courses/TrilhaEmpreendedoraOffer'
 import { CourseSchema } from '@/components/seo/CourseSchema'
 import { BreadcrumbSchema } from '@/components/seo/BreadcrumbSchema'
 import { RichTextRenderer } from '@/components/blog/RichTextRenderer'
@@ -210,8 +210,8 @@ export default async function CursoPage({ params }: CursoPageProps) {
                   <NCAContent />
                 ) : curso.slug === 'nce-nutricao-clinica-estrategica' ? (
                   <NCEContent />
-                ) : curso.slug === 'nutri-ceo' ? (
-                  <NutriCEOContent />
+                ) : curso.slug === 'trilha-empreendedora' ? (
+                  <TrilhaEmpreendedoraContent />
                 ) : (
                   <RichTextRenderer
                     content={curso.content}
@@ -233,8 +233,8 @@ export default async function CursoPage({ params }: CursoPageProps) {
             <div className="sticky top-24 space-y-6">
               {/* Payment Card */}
               <div className="rounded-lg border bg-card p-6 shadow-sm">
-                {curso.slug === 'nutri-ceo' ? (
-                  <NutriCEOOffer course={{
+                {curso.slug === 'trilha-empreendedora' ? (
+                  <TrilhaEmpreendedoraOffer course={{
                     slug: curso.slug,
                     title: curso.title,
                     price: curso.price,
@@ -275,14 +275,14 @@ export default async function CursoPage({ params }: CursoPageProps) {
                   <Button variant="outline" className="w-full" asChild>
                     <a
                       href={`https://wa.me/5521980082458?text=${encodeURIComponent(
-                        curso.slug === 'nutri-ceo'
+                        curso.slug === 'trilha-empreendedora'
                           ? `Olá! Já sou ou fui aluno da Nutrindo Juntos e quero garantir meu desconto no curso ${curso.title}`
                           : `Olá! Estou interessado em saber mais sobre o curso ${curso.title}`
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
-                      {curso.slug === 'nutri-ceo'
+                      {curso.slug === 'trilha-empreendedora'
                         ? 'Já é ou foi aluno, garanta seu desconto'
                         : 'Falar com a Equipe'}
                     </a>
@@ -290,8 +290,8 @@ export default async function CursoPage({ params }: CursoPageProps) {
                 </div>
               </div>
 
-              {/* Parceria RH+ (NCA), nada (Nutri CEO: já listado na oferta) ou features padrão */}
-              {curso.slug === 'nutri-ceo' ? null : curso.slug === 'nca-nutricao-clinica-aplicada' ? (
+              {/* Parceria RH+ (NCA), nada (Trilha Empreendedora: já listado na oferta) ou features padrão */}
+              {curso.slug === 'trilha-empreendedora' ? null : curso.slug === 'nca-nutricao-clinica-aplicada' ? (
                 <RHPartnership />
               ) : (
               <div className="rounded-lg border bg-card p-6 shadow-sm">

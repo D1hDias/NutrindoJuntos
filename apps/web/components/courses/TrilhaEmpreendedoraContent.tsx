@@ -54,7 +54,7 @@ const modules = [
 
 const journeyBonus = {
   title: 'E você não estará sozinho nessa jornada',
-  subtitle: 'Ao entrar para o Nutri CEO, você terá:',
+  subtitle: 'Ao entrar na Trilha Empreendedora, você terá:',
   items: [
     '1 ano de acesso à formação',
     'Grupo exclusivo no WhatsApp, para networking, trocas e compartilhamento de materiais',
@@ -63,11 +63,11 @@ const journeyBonus = {
   ],
 }
 
-export function NutriCEOContent() {
+export function TrilhaEmpreendedoraContent() {
   return (
     <div className="space-y-16">
 
-      {/* O que é o Nutri CEO */}
+      {/* O que é a Trilha Empreendedora */}
       <div className="space-y-4">
         <p className="text-lg leading-relaxed text-neutral-600">
           Ser um excelente nutricionista é o começo. Mas construir uma carreira sustentável,
@@ -75,8 +75,8 @@ export function NutriCEOContent() {
           exige habilidades que nem sempre são ensinadas na graduação.
         </p>
         <p className="text-lg leading-relaxed text-neutral-600">
-          O Nutri CEO é uma iniciativa da Nutrindo Juntos em parceria com a faculdade VP. Ele foi
-          criado justamente para nutricionistas que estão começando a empreender e querem construir
+          A Trilha Empreendedora é uma iniciativa da Nutrindo Juntos em parceria com a faculdade VP. Ela foi
+          criada justamente para nutricionistas que estão começando a empreender e querem construir
           seu negócio com mais estratégia, segurança e profissionalismo.
         </p>
         <p className="text-lg font-medium text-graphite">
@@ -150,7 +150,7 @@ export function NutriCEOContent() {
           trás da sua profissão.
         </p>
         <h2 className="mb-8 text-center text-xl font-bold">
-          Nutri CEO — conhecimento para atender.
+          Trilha Empreendedora — conhecimento para atender.
           <br />
           Estratégia para crescer.
         </h2>

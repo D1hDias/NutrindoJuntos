@@ -79,6 +79,12 @@ const productionConfig = {
         destination: '/',
         permanent: true,
       },
+      // Curso renomeado de "Nutri CEO" para "Trilha Empreendedora" (direitos autorais): links antigos seguem valendo
+      {
+        source: '/cursos/nutri-ceo',
+        destination: '/cursos/trilha-empreendedora',
+        permanent: true,
+      },
     ]
   },
 

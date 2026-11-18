@@ -5,7 +5,7 @@
 #
 # Estrutura esperada:
 #   _fotos-entrada/aulas/        _fotos-entrada/eventos/        _fotos-entrada/bastidores/
-#   _fotos-entrada/cursos/<slug-do-curso>/   (ex.: cursos/nca, cursos/nce, cursos/nutri-ceo)
+#   _fotos-entrada/cursos/<slug-do-curso>/   (ex.: cursos/nca, cursos/nce, cursos/trilha-empreendedora)
 #
 # O site usa next/image com "unoptimized", entao esta conversao e a unica otimizacao das fotos.
 # A saida e recriada do zero a cada execucao, a partir dos originais.

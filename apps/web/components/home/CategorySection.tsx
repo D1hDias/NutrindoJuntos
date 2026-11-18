@@ -35,7 +35,7 @@ const categories: CategoryItem[] = [
     courseCount: 1,
     icon: Palette,
     children: [
-      { label: 'Nutri CEO', href: '/cursos/nutri-ceo' },
+      { label: 'Trilha Empreendedora', href: '/cursos/trilha-empreendedora' },
     ],
   },
   {
